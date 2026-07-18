@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+
+    <style>
+        /* ── HERO HEADER ── */
+        .contact-hero {
+            text-align: center;
+            padding: 0 30px 80px 32px;
+            border-bottom: 1px solid #c8c0b0;
+        }
+
+        .contact-hero h1 {
+            font-weight: 800;
+            font-size: 158px;
+            color: black;
+        }
+
+        .contact-hero .tagline {
+            justify-content: center;
+        }
+
+        /* ── MAIN CONTENT ── */
+        .contact-main {
+            display: flex;
+            gap: 48px;
+            padding: 100px;
+            align-items: flex-start;
+            background-color: white;
+        }
+
+        /* Left */
+        .contact-left {
+            width: 600px;
+            align-items: start;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact-left h2 {
+            font-size: 68px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .contact-left p {
+            font-size: 20px;
+            margin-bottom: 28px;
+        }
+
+        .contact-info {
+            list-style: none;
+            margin-bottom: 24px;
+        }
+
+        .contact-info li {
+            display: flex;
+            gap: 10px;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .contact-info li strong {
+            font-weight: 800;
+        }
+
+        .contact-info li a {
+            color: black;
+            text-decoration: none;
+        }
+
+        .contact-info li a:hover {
+            text-decoration: underline;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 12px;
+        }
+
+
+        .social-icons svg {
+            width: 32px;
+            height: 32px;
+            stroke: currentColor;
+            stroke-width: 1.8;
+            fill: none;
+        }
+
+        /* Right: Form */
+        .contact-right {
+            flex: 1;
+        }
+
+        .form-field {
+            border-bottom: 2px solid #000;
+            margin-bottom: 44px;
+            padding-bottom: 15px;
+        }
+
+        .form-field input,
+        .form-field textarea {
+            width: 100%;
+            background: transparent;
+            border: none;
+            outline: none;
+            font-family: 'EB Garamond', serif;
+            font-size: 20px;
+            color: #000;
+            padding: 10px 0;
+            resize: none;
+        }
+
+        .form-field input::placeholder,
+        .form-field textarea::placeholder {
+            color: #000;
+        }
+
+        .form-field textarea {
+            height: 150px;
+        }
+
+        .submit-btn {
+            display: block;
+            background: #000;
+            color: #fff;
+            border: none;
+            border-radius: 60px;
+            padding: 14px 36px;
+            font-family: 'EB Garamond', serif;
+            font-size: 16px;
+            font-weight: 600;
+            text-transform: uppercase;
+            cursor: pointer;
+            justify-self: center;
+            transition: background 0.2s;
+        }
+
+        /* ── MAP ── */
+        .map-wrap {
+            width: 100%;
+            height: 700px;
+        }
+
+        .map-wrap iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 700px) {
+            .contact-main {
+                flex-direction: column;
+                padding: 36px 24px;
+            }
+
+            .contact-left {
+                flex: none;
+            }
+        }
+
+
+        /* ============================================================
+   CONTACT PAGE — responsive overrides
+   ============================================================ */
+
+        /* ── 1280px ── */
+        @media (max-width: 1280px) {
+
+            .contact-hero h1 {
+                font-size: 110px;
+            }
+
+            .contact-left h2 {
+                font-size: 52px;
+            }
+
+            .contact-left {
+                width: 480px;
+            }
+        }
+
+
+        /* ── 1024px ── */
+        @media (max-width: 1024px) {
+
+            .contact-hero {
+                padding: 0 20px 48px;
+            }
+
+            .contact-hero h1 {
+                font-size: 76px;
+            }
+
+            .contact-main {
+                padding: 60px 40px;
+                gap: 32px;
+            }
+
+            .contact-left {
+                width: 360px;
+            }
+
+            .contact-left h2 {
+                font-size: 40px;
+            }
+
+            .contact-left p,
+            .contact-info li {
+                font-size: 17px;
+            }
+
+            .form-field input,
+            .form-field textarea {
+                font-size: 17px;
+            }
+
+            .map-wrap {
+                height: 500px;
+            }
+        }
+
+
+        /* ── 768px — stack left/right ── */
+        @media (max-width: 768px) {
+
+            .contact-hero h1 {
+                font-size: 48px;
+            }
+
+            .contact-hero {
+                padding: 0 16px 32px;
+            }
+
+            /* override the existing 700px breakpoint to be consistent */
+            .contact-main {
+                flex-direction: column;
+                padding: 40px 24px;
+                gap: 36px;
+            }
+
+            .contact-left {
+                width: 100%;
+            }
+
+            .contact-left h2 {
+                font-size: 32px;
+            }
+
+            .contact-left p {
+                font-size: 16px;
+            }
+
+            .contact-info li {
+                font-size: 16px;
+            }
+
+            .contact-right {
+                width: 100%;
+            }
+
+            .form-field input,
+            .form-field textarea {
+                font-size: 16px;
+            }
+
+            .form-field textarea {
+                height: 120px;
+            }
+
+            .map-wrap {
+                height: 380px;
+            }
+        }
+
+
+        /* ── 480px ── */
+        @media (max-width: 480px) {
+
+            .contact-hero h1 {
+                font-size: 32px;
+            }
+
+            .contact-hero {
+                padding: 0 16px 24px;
+            }
+
+            .contact-main {
+                padding: 28px 16px;
+            }
+
+            .contact-left h2 {
+                font-size: 26px;
+            }
+
+            .contact-left p,
+            .contact-info li {
+                font-size: 14px;
+            }
+
+            .social-icons svg {
+                width: 22px;
+                height: 22px;
+            }
+
+            .form-field input,
+            .form-field textarea {
+                font-size: 14px;
+                padding: 6px 0;
+            }
+
+            .form-field {
+                margin-bottom: 28px;
+            }
+
+            .form-field textarea {
+                height: 100px;
+            }
+
+            .submit-btn {
+                font-size: 13px;
+                padding: 12px 28px;
+            }
+
+            .map-wrap {
+                height: 280px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <site-header></site-header>
+
+    <!-- Hero Header -->
+    <div class="contact-hero">
+        <h1>Contact Us</h1>
+        <div class="tagline">
+            <span>Since 1952</span>
+            <span class="dot">●</span>
+            <span>Authentically Egyptian</span>
+            <span class="dot">●</span>
+            <span>100% Handmade</span>
+        </div>
+    </div>
+
+    <!-- Main -->
+    <div class="contact-main">
+
+        <div class="contact-left">
+            <h2>Get in Touch</h2>
+            <p>We're here to help you find the perfect rug or assist with any inquiries. Whether you have a question,
+                need guidance, or want to learn more about our collections and services, our team is always ready to
+                support you.</p>
+
+            <ul class="contact-info">
+                <li><strong>Phone</strong> <a href="tel:+201234567890">+20 123 456 7890</a></li>
+                <li><strong>Email</strong> <a href="mailto:info@abdoumostafa.com">info@abdoumostafa.com</a></li>
+                <li><strong>Address</strong> <span>123 Downtown Street, Cairo, Egypt</span></li>
+            </ul>
+
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook">
+                    <img src="/assets/svg/facebook.svg" alt="">
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <img src="/assets/svg/insta.svg" alt="">
+
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                    <img src="/assets/svg/linkedin.svg" alt="">
+
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-right">
+            <div class="form-field">
+                <input type="text" placeholder="Full Name" />
+            </div>
+            <div class="form-field">
+                <input type="tel" placeholder="Phone Number" />
+            </div>
+            <div class="form-field">
+                <input type="email" placeholder="Email Address" />
+            </div>
+            <div class="form-field">
+                <textarea placeholder="Comments (Optional)"></textarea>
+            </div>
+            <button class="submit-btn">Submit Request</button>
+        </div>
+
+    </div>
+
+    <!-- Map -->
+    <div class="map-wrap">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110502.76983203565!2d31.18401!3d30.05544!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583fa60b21beeb%3A0x79dfb296e8423bba!2sCairo%2C%20Egypt!5e0!3m2!1sen!2s!4v1700000000000"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+    <site-footer></site-footer>
+
+
+    <script src="/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .about-branding-text {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .about-branding-text h1 {
+            font-weight: 800;
+            font-size: 158px;
+            color: black;
+        }
+
+
+        /* From sEction */
+        .from-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            /* margin-top: 50px; */
+            padding: 60px 0;
+            background-color: white;
+        }
+
+        .from-section h1 {
+            color: black;
+            font-weight: 800;
+            font-size: 68px;
+        }
+
+        .about-description-box {
+            width: 1000px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .from-section p {
+            color: black;
+            font-size: 20px;
+            text-align: center;
+        }
+
+        /* Mission Vison sectio */
+        .mission-section {
+            width: 100%;
+            padding: 100px 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 60px;
+        }
+
+        .tab {
+            width: 100%;
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+        }
+
+        .tab-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .tab-title h3 {
+            font-size: 68px;
+            font-weight: 800;
+        }
+
+        .tab-title img {
+            width: 60px;
+        }
+
+        .tab-description {
+            width: 450px;
+            display: flex;
+            flex-direction: column;
+            gap: 60px;
+        }
+
+        .tab-description p {
+            font-size: 20px;
+        }
+
+        .tab-img img {
+            width: 428px;
+        }
+
+        .vision-tab {
+            flex-direction: row-reverse;
+        }
+
+        .vision-tab .tab-title {
+            flex-direction: row-reverse;
+        }
+
+        .vision-tab .tab-title img {
+            transform: scaleX(-1);
+        }
+
+        /* ============================================================
+         ABOUT PAGE — responsive overrides
+         ============================================================ */
+
+        /* ── 1280px ── */
+        @media (max-width: 1280px) {
+
+            .about-branding-text h1 {
+                font-size: 110px;
+            }
+
+            .from-section h1 {
+                font-size: 52px;
+            }
+
+            .about-description-box {
+                width: 780px;
+            }
+
+            .tab-title h3 {
+                font-size: 52px;
+            }
+
+            .tab-description {
+                width: 380px;
+            }
+
+            .tab-img img {
+                width: 340px;
+            }
+        }
+
+
+        /* ── 1024px ── */
+        @media (max-width: 1024px) {
+
+            .about-branding-text h1 {
+                font-size: 76px;
+            }
+
+            .from-section {
+                padding: 48px 24px;
+            }
+
+            .from-section h1 {
+                font-size: 40px;
+            }
+
+            .about-description-box {
+                width: 100%;
+                max-width: 700px;
+            }
+
+            .from-section p {
+                font-size: 17px;
+            }
+
+            .mission-section {
+                padding: 60px 20px;
+                gap: 48px;
+            }
+
+            .tab {
+                gap: 24px;
+            }
+
+            .tab-title h3 {
+                font-size: 40px;
+            }
+
+            .tab-title img {
+                width: 44px;
+            }
+
+            .tab-description {
+                width: 320px;
+                gap: 32px;
+            }
+
+            .tab-description p {
+                font-size: 17px;
+            }
+
+            .tab-img img {
+                width: 280px;
+            }
+        }
+
+
+        /* ── 768px — stack mission/vision tabs ── */
+        @media (max-width: 768px) {
+
+            .about-branding-text h1 {
+                font-size: 48px;
+            }
+
+            .about-branding-text {
+                margin-bottom: 20px;
+            }
+
+            .from-section {
+                padding: 40px 20px;
+            }
+
+            .from-section h1 {
+                font-size: 30px;
+                text-align: center;
+            }
+
+            .about-description-box {
+                width: 100%;
+            }
+
+            .from-section p {
+                font-size: 16px;
+            }
+
+            .mission-section {
+                padding: 40px 20px;
+                gap: 40px;
+            }
+
+            /* stack each tab vertically */
+            .tab {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 24px;
+            }
+
+            /* vision tab: cancel row-reverse, stack same as mission */
+            .vision-tab {
+                flex-direction: column;
+            }
+
+            .vision-tab .tab-title {
+                flex-direction: row;
+            }
+
+            .tab-title h3 {
+                font-size: 32px;
+            }
+
+            .tab-title img {
+                width: 36px;
+            }
+
+            .tab-description {
+                width: 100%;
+                gap: 20px;
+            }
+
+            .tab-description p {
+                font-size: 16px;
+            }
+
+            .tab-img {
+                width: 100%;
+            }
+
+            .tab-img img {
+                width: 100%;
+                height: 260px;
+                object-fit: cover;
+            }
+        }
+
+
+        /* ── 480px ── */
+        @media (max-width: 480px) {
+
+            .about-branding-text h1 {
+                font-size: 32px;
+            }
+
+
+            .from-section h1 {
+                font-size: 22px;
+            }
+
+            .from-section p {
+                font-size: 14px;
+            }
+
+            .mission-section {
+                padding: 28px 16px;
+                gap: 28px;
+            }
+
+            .tab-title h3 {
+                font-size: 24px;
+            }
+
+            .tab-title img {
+                width: 28px;
+            }
+
+            .tab-description p {
+                font-size: 14px;
+            }
+
+            .tab-img img {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <site-header></site-header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="about-hero-section">
+
+            <div class="about-branding-text">
+                <h1>Abdou Mostafa</h1>
+
+                <div class="tagline">
+                    <span>Since 1952</span>
+                    <span class="dot">●</span>
+                    <span>Authentically Egyptian</span>
+                    <span class="dot">●</span>
+                    <span>100% Handmade</span>
+                </div>
+            </div>
+
+            <img src="/assets/images/about-banner.png" alt="Sitting Area" style="width: 100%;">
+        </section>
+
+
+        <!-- From Section -->
+        <section class="from-section">
+            <h1>From Cairo, Since 1952</h1>
+
+            <div class="about-description-box">
+                <p>In 1952, Haj Abdou opened the “Abdou Mostafa for handmade rugs” in Downtown, Cairo. Since then, the
+                    business grew
+                    impressively and became a family company that today is in its third generation and has been synonym
+                    of
+                    quality for
+                    handmade rugs and kilims for over 75 years.</p>
+
+                <p>Such an achievement was conquered by being aware of new trends at the same time than keeping the
+                    quality
+                    and luxury that
+                    made the brand to be internationally recognized.</p>
+            </div>
+        </section>
+
+
+        <!-- mission Section -->
+        <section class="mission-section">
+
+            <div class="missio-tab tab">
+                <div class="tab-title">
+                    <h3>Our Mission</h3>
+                    <img src="/assets/svg/arrow.svg" alt="">
+                </div>
+
+                <div class="tab-description">
+                    <p>We are proud to provide exclusive experiences and customer care that meets our clients’
+                        expectations,
+                        built on over 75
+                        years of expertise in handmade rugs and kilims.</p>
+
+                    <p>As one of Egypt’s leading handmade rug producers, we design and craft rugs in any color and size
+                        through our own
+                        factories, where every piece is dyed, woven, and finished with precision. Our specialized team
+                        is
+                        committed to
+                        excellence at every stage, including restoration services, ensuring the highest standards under
+                        ISO
+                        certification while
+                        bringing hundreds of unique pieces to life each year.</p>
+                </div>
+
+                <div class="tab-img">
+                    <img src="/assets/images/about-mission.png" alt="">
+                </div>
+
+            </div>
+
+            <div class="vision-tab tab">
+                <div class="tab-title">
+                    <h3>Our Vision</h3>
+                    <img src="/assets/svg/arrow.svg" alt="">
+                </div>
+
+                <div class="tab-description">
+                    <p>To expand our presence globally while delivering exceptional customer experiences wherever our
+                        clients are, making our
+                        products more accessible across the world.</p>
+
+                    <p> We aim to continuously blend tradition with innovation, creating exclusive designs that push
+                        boundaries while
+                        maintaining the timeless quality we are known for. Our vision is to remain committed to
+                        excellence, offering the finest
+                        products and services for generations to come.</p>
+                </div>
+
+                <div class="tab-img">
+                    <img src="/assets/images/about-vision.png" alt="">
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <site-footer></site-footer>
+
+
+
+    <script src="/script.js"></script>
+</body>
+
+</html>

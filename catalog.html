@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catalog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+
+    <style>
+        .catalog-header {
+            text-align: center;
+            padding: 0 0 80px 0;
+        }
+
+        .catalog-header h1 {
+            font-size: 158px;
+            font-weight: 800;
+            display: inline-block;
+            padding-bottom: 20px;
+        }
+
+        .tagline {
+            justify-content: center;
+        }
+
+        /* 3-column grid */
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            padding-inline: 40px;
+            padding-bottom: 30px;
+        }
+
+        .catalog-grid img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+        /* Row 1: col1 spans 2 cols (wider), col2 is 1 col */
+        .item-1 {
+            grid-column: 1 / 3;
+        }
+
+        .item-2 {
+            grid-column: 3;
+        }
+
+        .item-7 {
+            grid-column: 2/ 4;
+        }
+
+        /* ============================================================
+   CATALOG PAGE — responsive overrides
+   ============================================================ */
+
+        /* ── 1280px ── */
+        @media (max-width: 1280px) {
+
+            .catalog-header h1 {
+                font-size: 110px;
+            }
+        }
+
+
+        /* ── 1024px ── */
+        @media (max-width: 1024px) {
+
+            .catalog-header {
+                padding: 0 0 48px 0;
+            }
+
+            .catalog-header h1 {
+                font-size: 76px;
+                padding-bottom: 14px;
+            }
+
+            .catalog-grid {
+                padding-inline: 20px;
+                gap: 8px;
+            }
+        }
+
+
+        /* ── 768px — collapse to 2-col, remove all spans ── */
+        @media (max-width: 768px) {
+
+            .catalog-header {
+                padding: 0 0 32px 0;
+            }
+
+            .catalog-header h1 {
+                font-size: 48px;
+                padding-bottom: 10px;
+            }
+
+            .catalog-grid {
+                grid-template-columns: 1fr 1fr;
+                padding-inline: 12px;
+                gap: 6px;
+            }
+
+            /* reset all custom spans — every item fills 1 col */
+            .catalog-grid .item-1,
+            .catalog-grid .item-2,
+            .catalog-grid .item-7 {
+                grid-column: auto;
+            }
+        }
+
+
+        /* ── 480px — single column ── */
+        @media (max-width: 480px) {
+
+            .catalog-header h1 {
+                font-size: 32px;
+                padding-bottom: 8px;
+            }
+
+            .catalog-grid {
+                grid-template-columns: 1fr;
+                padding-inline: 0;
+                gap: 4px;
+            }
+
+            .catalog-grid .item-1,
+            .catalog-grid .item-2,
+            .catalog-grid .item-7 {
+                grid-column: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <site-header></site-header>
+
+    <div class="catalog-header">
+        <h1>Catalog</h1>
+        <div class="tagline">
+            <span>Since 1952</span>
+            <span class="dot">●</span>
+            <span>Authentically Egyptian</span>
+            <span class="dot">●</span>
+            <span>100% Handmade</span>
+        </div>
+    </div>
+
+    <div class="catalog-grid">
+        <div class="item-1">
+            <img src="/assets/images/catalog/c1.png" alt="Dining room rug" />
+        </div>
+        <div class="item-2">
+            <img src="/assets/images/catalog/c2.png" alt="Living room rug" />
+        </div>
+        <div class="item-3">
+            <img src="/assets/images/catalog/c3.png" alt="Full width rug" />
+        </div>
+        <div class="item-4">
+            <img src="/assets/images/catalog/c4.png" alt="Corner room rug" />
+        </div>
+        <div class="item-5">
+            <img src="/assets/images/catalog/c5.png" alt="Rug detail" />
+        </div>
+        <div class="item-6">
+            <img src="/assets/images/catalog/c6.png" alt="Rug detail" />
+        </div>
+        <div class="item-7">
+            <img src="/assets/images/catalog/c7.png" alt="Rug detail" />
+        </div>
+        <div class="item-8">
+            <img src="/assets/images/catalog/c8.png" alt="Rug detail" />
+        </div>
+        <div class="item-9">
+            <img src="/assets/images/catalog/c9.png" alt="Rug detail" />
+        </div>
+        <div class="item-10">
+            <img src="/assets/images/catalog/c10.png" alt="Rug detail" />
+        </div>
+    </div>
+
+    <site-footer></site-footer>
+
+
+    <script src="/script.js"></script>
+</body>
+
+</html>

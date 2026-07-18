@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <site-header></site-header>
+
+
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-inner-top">
+
+            <div class="branding-text">
+                <h1>Abdou Mostafa</h1>
+
+                <div class="tagline">
+                    <span>Since 1952</span>
+                    <span class="dot">●</span>
+                    <span>Authentically Egyptian</span>
+                    <span class="dot">●</span>
+                    <span>100% Handmade</span>
+                </div>
+            </div>
+
+            <div class="hero-qualities">
+                <h5>Premium Luxury</h5>
+                <h5>Rugs Creators</h5>
+            </div>
+        </div>
+
+        <img src="/assets/images/hero-banner.png" alt="Sitting Area" style="width: 100%;">
+    </section>
+
+
+    <!-- History section -->
+    <section class="since-section">
+        <div class="since-inner">
+
+            <!-- Left: large image -->
+            <div class="since-img-left">
+                <img src="/assets/images/since-img1.png" alt="Hands crafting a handmade rug on a wooden table" />
+            </div>
+
+            <!-- Right: text + bottom image -->
+            <div class="since-right">
+
+                <div class="since-text">
+                    <h2>Since 1952</h2>
+                    <p>
+                        In 1952, Haj Abdou opened the "Abdou Mostafa for handmade rugs" in
+                        Downtown, Cairo. Since then, the business grew impressively and became a
+                        family company that today is in its third generation and has been synonym of
+                        quality for handmade rugs and kilims for over 75 years.
+                    </p>
+                    <p>
+                        Such an achievement was conquered by being aware of new trends at the same
+                        time than keeping the quality and luxury that made the brand to be
+                        internationally recognized.
+                    </p>
+                    <a href="#" class="know-more">Know More</a>
+                </div>
+
+
+            </div>
+            <!-- Bottom-right image, sits below left image vertically -->
+            <div class="since-img-bottom">
+                <img src="/assets/images/since-img2.png" alt="Person laying a handmade rug on the floor by a window" />
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Collection Section -->
+    <section class="collections">
+        <h2>Our Collections</h2>
+
+        <!-- Row 1: Modern -->
+        <div class="row1">
+            <img src="/assets/images/collection1.png" alt="Modern rug in a living room" />
+            <span class="label">Modern.</span>
+        </div>
+
+        <!-- Row 2: Contemporary -->
+        <div class="row2">
+            <div>
+                <span class="label">Contemporary.</span>
+                <span class="watermark">A.M</span>
+            </div>
+
+            <img src="/assets/images/collection2.png" alt="Contemporary rug in a living room" />
+        </div>
+
+        <!-- Row 3: Traditional -->
+        <div class="row3">
+            <img src="/assets/images/collection3.png" alt="Traditional rug" />
+            <span class="label">Traditional.</span>
+        </div>
+
+        <!-- Row 4: Vintage -->
+        <div class="row4">
+            <span class="label">Vintage.</span>
+            <img src="/assets/images/collection4.png" alt="Vintage rug in a room" />
+        </div>
+
+    </section>
+
+
+    <!-- introduction video  Section -->
+    <section class="intro-video-section">
+        <img src="/assets/images/intro.png" alt="">
+    </section>
+
+
+
+    <!-- Carousel Section -->
+    <section class="section">
+        <h2>Signature Rugs</h2>
+
+        <div class="carousel-wrap">
+            <div class="track" id="track">
+                <!-- JS renders cards here -->
+            </div>
+        </div>
+
+        <div class="arrows">
+            <button class="arrow" id="prev" aria-label="Previous">
+                <svg width="31" height="31" viewBox="0 0 31 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M21.625 15.5H9.33331M16.7083 20.4167L21.625 15.5L16.7083 10.5833M22.2268 0.750002H8.77325C6.78413 0.750002 4.87644 1.54019 3.47 2.94669L2.94669 3.47C1.54019 4.87644 0.750002 6.78413 0.750002 8.77325V22.2267C0.750002 24.2159 1.54019 26.1236 2.94669 27.53L3.47 28.0533C4.87644 29.4598 6.78413 30.25 8.77325 30.25H22.2268C24.2159 30.25 26.1235 29.4598 27.53 28.0533L28.0533 27.53C29.4598 26.1236 30.25 24.2159 30.25 22.2267V8.77325C30.25 6.78413 29.4598 4.87644 28.0533 3.47L27.53 2.94669C26.1235 1.54019 24.2159 0.750002 22.2268 0.750002Z"
+                        stroke="black" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+            <button class="arrow" id="next" aria-label="Next">
+                <svg width="31" height="31" viewBox="0 0 31 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M21.625 15.5H9.33331M16.7083 20.4167L21.625 15.5L16.7083 10.5833M22.2268 0.750002H8.77325C6.78413 0.750002 4.87644 1.54019 3.47 2.94669L2.94669 3.47C1.54019 4.87644 0.750002 6.78413 0.750002 8.77325V22.2267C0.750002 24.2159 1.54019 26.1236 2.94669 27.53L3.47 28.0533C4.87644 29.4598 6.78413 30.25 8.77325 30.25H22.2268C24.2159 30.25 26.1235 29.4598 27.53 28.0533L28.0533 27.53C29.4598 26.1236 30.25 24.2159 30.25 22.2267V8.77325C30.25 6.78413 29.4598 4.87644 28.0533 3.47L27.53 2.94669C26.1235 1.54019 24.2159 0.750002 22.2268 0.750002Z"
+                        stroke="black" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <site-footer></site-footer>
+
+
+    <script src="/script.js"></script>
+    <script>
+        const rugs = [
+            { src: '/assets/images/rugs/rug1.png', alt: 'Striped Rug' },
+            { src: '/assets/images/rugs/rug2.png', alt: 'Floral Dark Rug' },
+            { src: '/assets/images/rugs/rug3.png', alt: 'Botanical Rug' },
+            { src: '/assets/images/rugs/rug4.png', alt: 'Meadow Rug' },
+            { src: '/assets/images/rugs/rug5.png', alt: 'Checkered Rug' },
+        ];
+
+        // Positions: -2, -1, 0(center), 1, 2
+        const posClass = { '-2': 'pos-side2', '-1': 'pos-side1', '0': 'pos-center', '1': 'pos-side1', '2': 'pos-side2' };
+
+        let current = 0;
+        const track = document.getElementById('track');
+
+        function render() {
+            track.innerHTML = '';
+            const total = rugs.length;
+
+            for (let offset = -2; offset <= 2; offset++) {
+                const idx = (current + offset + total) % total;
+                const div = document.createElement('div');
+                div.className = 'rug ' + (posClass[offset] || 'pos-hidden');
+                const img = document.createElement('img');
+                img.src = rugs[idx].src;
+                img.alt = rugs[idx].alt;
+                div.appendChild(img);
+
+                // Click side rugs to navigate
+                if (offset === -1) div.addEventListener('click', () => go(-1));
+                if (offset === 1) div.addEventListener('click', () => go(1));
+
+                track.appendChild(div);
+            }
+        }
+
+        function go(dir) {
+            current = (current + dir + rugs.length) % rugs.length;
+            render();
+        }
+
+        document.getElementById('prev').addEventListener('click', () => go(-1));
+        document.getElementById('next').addEventListener('click', () => go(1));
+
+        render();
+    </script>
+
+</body>
+
+</html>

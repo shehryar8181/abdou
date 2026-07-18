@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maintenance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+
+
+    <style>
+        /* ── HEADER ── */
+        .page-header {
+            text-align: center;
+            padding: 0 0 80px 0;
+        }
+
+        .page-header h1 {
+            font-size: 158px;
+            font-weight: 900;
+            margin-bottom: 14px;
+        }
+
+        .tagline {
+            justify-content: center;
+        }
+
+        /* ── BLOCKS ── */
+
+        /* Block 1: image left, text right */
+        .block {
+            display: flex;
+            gap: 7vw;
+        }
+
+        .block img {
+            width: 50%;
+            object-fit: cover;
+            display: block;
+            flex-shrink: 0;
+        }
+
+        .block-text {
+            width: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: start;
+            padding-left: 4vw;
+        }
+
+        .block-text h2 {
+            font-size: 68px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .block-text p {
+            font-size: 20px;
+        }
+
+        .reverse {
+            flex-direction: row-reverse;
+        }
+
+
+        /* reruest Section */
+        .request-from {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: white;
+            padding: 70px 0;
+            gap: 30px;
+        }
+
+        .request-from h1 {
+            font-size: 68px;
+        }
+
+        .request-from div {
+            width: 600px;
+
+        }
+
+        .form-field {
+            border-bottom: 2px solid #000;
+            margin-bottom: 44px;
+            padding-bottom: 15px;
+        }
+
+        .form-field input,
+        .form-field textarea {
+            width: 100%;
+            background: transparent;
+            border: none;
+            outline: none;
+            font-family: 'EB Garamond', serif;
+            font-size: 20px;
+            color: #000;
+            padding: 10px 0;
+            resize: none;
+        }
+
+        .form-field input::placeholder,
+        .form-field textarea::placeholder {
+            color: #000;
+        }
+
+        .form-field textarea {
+            height: 150px;
+        }
+
+        .submit-btn {
+            display: block;
+            background: #000;
+            color: #fff;
+            border: none;
+            border-radius: 60px;
+            padding: 14px 36px;
+            font-family: 'EB Garamond', serif;
+            font-size: 16px;
+            font-weight: 600;
+            text-transform: uppercase;
+            cursor: pointer;
+            justify-self: center;
+            transition: background 0.2s;
+        }
+
+
+        .field-label {
+            display: block;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 32px;
+        }
+
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        /* Hide native radio */
+        .radio-option input[type="radio"] {
+            display: none;
+        }
+
+        /* Custom circle */
+        .radio-custom {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            border: 2px solid #000;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: border-color 0.2s;
+        }
+
+        /* Filled dot when checked */
+        .radio-option input[type="radio"]:checked+.radio-custom {
+            border-color: #000;
+        }
+
+        .radio-option input[type="radio"]:checked+.radio-custom::after {
+            content: '';
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: #000;
+        }
+
+        /* ============================================================
+   MAINTENANCE PAGE — responsive overrides
+   ============================================================ */
+
+        /* ── 1280px ── */
+        @media (max-width: 1280px) {
+
+            .page-header h1 {
+                font-size: 110px;
+            }
+
+            .block-text h2 {
+                font-size: 52px;
+            }
+
+            .block-text {
+                width: 420px;
+            }
+
+            .request-from h1 {
+                font-size: 52px;
+            }
+        }
+
+
+        /* ── 1024px ── */
+        @media (max-width: 1024px) {
+
+            .page-header {
+                padding: 0 0 48px;
+            }
+
+            .page-header h1 {
+                font-size: 76px;
+            }
+
+            .block {
+                gap: 4vw;
+            }
+
+            .block-text {
+                width: 340px;
+                padding-left: 2vw;
+            }
+
+            .block-text h2 {
+                font-size: 40px;
+            }
+
+            .block-text p {
+                font-size: 17px;
+            }
+
+            .request-from {
+                padding: 48px 24px;
+            }
+
+            .request-from h1 {
+                font-size: 40px;
+            }
+
+            .request-from div {
+                width: 100%;
+                max-width: 560px;
+            }
+        }
+
+
+        /* ── 768px — stack blocks ── */
+        @media (max-width: 768px) {
+
+            .page-header h1 {
+                font-size: 48px;
+                margin-bottom: 10px;
+            }
+
+            .page-header {
+                padding: 0 0 32px;
+            }
+
+            /* stack both blocks + cancel reverse */
+            .block,
+            .block.reverse {
+                flex-direction: column;
+                gap: 0;
+            }
+
+            .block img {
+                width: 100%;
+                height: 280px;
+            }
+
+            .block-text {
+                width: 100%;
+                padding: 32px 24px;
+            }
+
+            .block-text h2 {
+                font-size: 32px;
+            }
+
+            .block-text p {
+                font-size: 16px;
+            }
+
+            .request-from {
+                padding: 40px 20px;
+            }
+
+            .request-from h1 {
+                font-size: 32px;
+            }
+
+            .request-from div {
+                width: 100%;
+            }
+
+            .form-field input,
+            .form-field textarea {
+                font-size: 16px;
+            }
+
+            .field-label {
+                font-size: 16px;
+            }
+
+            .radio-option {
+                font-size: 16px;
+            }
+        }
+
+
+        /* ── 480px ── */
+        @media (max-width: 480px) {
+
+            .page-header h1 {
+                font-size: 32px;
+            }
+
+            .block img {
+                height: 220px;
+            }
+
+            .block-text {
+                padding: 24px 16px;
+            }
+
+            .block-text h2 {
+                font-size: 26px;
+            }
+
+            .block-text p {
+                font-size: 14px;
+            }
+
+            .request-from {
+                padding: 28px 16px;
+            }
+
+            .request-from h1 {
+                font-size: 26px;
+            }
+
+            .form-field input,
+            .form-field textarea {
+                font-size: 14px;
+                padding: 6px 0;
+            }
+
+            .form-field textarea {
+                height: 110px;
+            }
+
+            .field-label {
+                font-size: 14px;
+            }
+
+            .radio-option {
+                font-size: 14px;
+            }
+
+            .submit-btn {
+                font-size: 13px;
+                padding: 12px 28px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <site-header></site-header>
+
+    <div class="page-header">
+        <h1>Maintenance</h1>
+        <div class="tagline">
+            <span>Since 1952</span>
+            <span class="dot">●</span>
+            <span>Authentically Egyptian</span>
+            <span class="dot">●</span>
+            <span>100% Handmade</span>
+        </div>
+    </div>
+
+    <!-- Block 1: Expert Rug Cleaning -->
+    <div class="block">
+        <img src="/assets/images/maintain1.png" alt="Expert rug cleaning" />
+        <div class="block-text">
+            <h2>Expert Rug<br>Cleaning</h2>
+            <p>Your rugs deserve more than just cleaning — they deserve care. Using advanced techniques and specialized
+                machines, we gently remove dust and impurities while preserving the richness of every fiber. Each piece
+                is
+                treated with precision to restore its freshness, softness, and original beauty.</p>
+        </div>
+    </div>
+
+    <!-- Block 2: Precision Rug Restoration -->
+    <div class="block reverse">
+        <img src="/assets/images/maintain2.png" alt="Precision rug restoration" />
+        <div class="block-text">
+            <h2>Precision Rug<br>Restoration</h2>
+            <p>Your rugs deserve more than just cleaning — they deserve care. Using advanced techniques and specialized
+                machines, we gently remove dust and impurities while preserving the richness of every fiber. Each piece
+                is
+                treated with precision to restore its freshness, softness, and original beauty.</p>
+        </div>
+    </div>
+
+
+    <section class="request-from">
+
+        <h1>Request Service</h1>
+
+        <div>
+            <div class="form-field">
+                <input type="text" placeholder="Full Name" />
+            </div>
+            <div class="form-field">
+                <input type="tel" placeholder="Phone Number" />
+            </div>
+
+            <div class="form-field" style="border: none !important;">
+                <label class="field-label">Service Needed</label>
+                <div class="radio-group">
+                    <label class="radio-option">
+                        <input type="radio" name="service" value="cleaning" checked />
+                        <span class="radio-custom"></span>
+                        Cleaning
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="service" value="fixing" />
+                        <span class="radio-custom"></span>
+                        Fixing
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-field">
+                <textarea placeholder="Comments (Optional)"></textarea>
+            </div>
+            <button class="submit-btn">Submit Request</button>
+        </div>
+
+    </section>
+
+
+
+    <site-footer></site-footer>
+
+
+    <script src="/script.js"></script>
+</body>
+
+</html>
